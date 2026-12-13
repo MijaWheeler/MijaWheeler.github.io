@@ -1,0 +1,16 @@
+---
+layout: wrapper
+permalink: /essays/
+title: Essays
+---
+
+<section class="essay-list">
+    <h1>Essays</h1>
+    {% for essay in site.essays %}
+    <article>
+        <h2><a href="{{ essay.url }}">{{ essay.title }}</a></h2>
+        <p>{{ essay.excerpt | strip_html | truncate: 240 }}</p>
+        <a href="{{ essay.url }}">Read essay</a>
+    </article>
+    {% endfor %}
+</section>

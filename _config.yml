@@ -15,26 +15,34 @@ title: Mija Wheeler Professional Portfolio # This is what shows up in the tab of
 
 # Hero Section
 name: Mija Wheeler
-headline: Studying Computer Engineering at the University of Hawaii at Manoa.
+headline: "Studying Computer Engineering at UH Mānoa | Expected graduation: Spring 2027"
+
+summary: Pursuing embedded-systems and firmware work, especially scientific instruments that support environmental research.
 
 description: >- # dont remove this line. this will ignore all new lines until the next section
   Aloha, I'm Mija Wheeler, a Computer Engineering student at the University of Hawaiʻi at Mānoa graduating in Spring 2027. I'm obsessed with the boundary between physical systems and software, especially the sensors, embedded systems and instruments used to study and protect coastal ecosystems. I have a practical foundation in C and object-oriented Java programming, along with hands-on experience building and deploying hardware in the field, from a fleet of low-cost habitat cameras to launch and recovery operations for the Alvin submersible. I'm looking to build more experience in embedded systems and firmware, and to pursue research in scientific instrumentation.
 
+interests:
+  - Embedded systems and firmware
+  - Scientific instrumentation
+  - Coastal ecosystem monitoring
 
 # Place your profile image in /assets/images/profile-image/folder and edit the file name
-profile_image: ./assets/images/profile-image/headshot.jpg
+profile_image: /_projects/malama-project/headshot.jpg
 
 
 # Link your resume
 # You can place your resume in assets/resume/{resume.pdf or add external link such as pdf saved in google drive 
-resume-url: https://drive.google.com/file/d/13Z3duVzh-gguPU5r03oJVEE6rV9rd3DS/view?usp=sharing # or /assets/resume/resume.pdf
+resume-url: https://docs.google.com/document/d/1O7xi-IMoM8yMSooAT9XVnUauTX8ZMkhG/edit?usp=sharing&ouid=105477685450822366424&rtpof=true&sd=true#/assets/resume/resume.pdf
+#$https://drive.google.com/file/d/13Z3duVzh-gguPU5r03oJVEE6rV9rd3DS/view?usp=sharing # or /assets/resume/resume.pdf
 
 
 # Set up external links - this will show up as small icons next to your name.
 
 external-links:    # input only your own url slug. The icons with missing entries will not appear.
-  linkedin: mija-wheeler2    # https://www.linkedin.com/in/{your url slug} 
-  github: MijaWheeler    # https://github.com/{your url slug} 
+  linkedin: mija-wheeler2    # https://www.linkedin.com/in/{your url slug}
+  github: mijawheeler    # https://github.com/{your url slug}
+  email: mijawhee@hawaii.edu
   stackoverflow:       # https://stackoverflow.com/users/{your url slug}
   medium:            # https://medium.com/@{your url slug} 
   x-twitter:   # https://x.com/{your url slug} 
@@ -226,6 +234,9 @@ collections:
   projects:
     output: true
     permalink: /projects/:path/
+  essays:
+    output: true
+    permalink: /essays/:path/
 
 
 markdown: kramdown
@@ -246,6 +257,7 @@ plugins:
 
 include:
   - _projects
+  - _essays
 
 
 # Exclude from processing.

@@ -7,18 +7,23 @@
                 I'm {{ site.name | split: ' ' | first }} 
                 {% if site.external-links %}
                 <span class="external-links">
-                    {% assign platforms = "linkedin,x-twitter,github,stackoverflow,discord,medium,threads,bluesky,instagram,youtube" | split: "," %}
+                    {% assign platforms = "linkedin,github,email,x-twitter,stackoverflow,discord,medium,threads,bluesky,instagram,youtube" | split: "," %}
                     {% for platform in platforms %}
                         {% if site.external-links[platform] %}
                             {% case platform %}
                             {% when 'linkedin' %}
-                            <a href="https://www.linkedin.com/in/{{ site.external-links[platform] }}/" target="_blank">
-                                <i class="fa-brands fa-linkedin"></i>
+                            <a href="https://www.linkedin.com/in/{{ site.external-links[platform] }}/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
                             </a>
                         
                             {% when 'github' %}
-                                <a href="https://github.com/{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-brands fa-github"></i>
+                                <a href="https://github.com/{{ site.external-links[platform] }}/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                                </a>
+
+                            {% when 'email' %}
+                                <a href="mailto:{{ site.external-links[platform] }}" aria-label="Email">
+                                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
                                 </a>
                             
                             {% when 'stackoverflow' %}
@@ -68,8 +73,15 @@
                 {% endif %}
             </h2>
             
-            <h3> {{site.headline}} </h3>
-            <p> {{site.description}}</p>
+            <h3>{{ site.headline }}</h3>
+            <p>{{ site.summary }}</p>
+            <p>{{ site.description }}</p>
+            <h4>Interests</h4>
+            <ul class="interests">
+                {% for interest in site.interests %}
+                <li>{{ interest }}</li>
+                {% endfor %}
+            </ul>
             <div class="links">
                 <a href="#projects">
                     <i class="fa-solid fa-pen"></i>
@@ -83,11 +95,15 @@
                     <i class="fa-solid fa-envelope"></i>
                     <span>Contact Me</span>
                 </a>
+                <a href="/essays/">
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    <span>Essays</span>
+                </a>
             </div>
             
         </div>
         <div class="headshot">
-            <img src= {{site.profile_image}} alt="john doe headshot">       
+            <img src="{{ site.profile_image }}" alt="{{ site.name }} headshot">
         </div>
     </div>
     
