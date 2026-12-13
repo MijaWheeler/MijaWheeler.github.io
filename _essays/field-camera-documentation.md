@@ -1,6 +1,13 @@
 ---
 layout: essay
 title: The Camera Is Only Half the Instrument
+date_written: 2026-12-12
+project_date: 2022-01-01
+tags:
+  - Field Engineering
+  - Marine Technology
+  - Technical Documentation
+hidden: false
 ---
 
 Building a field instrument does not end when its electronics work on a bench. During my work with Mālama Maunalua, I helped assemble and deploy ten low-cost cameras for marine habitat monitoring. The cameras were intended to support near-shore reef work, and the people using them were scientists and community members, not just engineers. That changed how I thought about what it means for a system to be finished.

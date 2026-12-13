@@ -1,6 +1,12 @@
 ---
 layout: post
 title: Alvin Launch and Recovery Operations
+date_written: 2026-12-12
+project_date: 2023-06-01
+tags:
+  - Field Engineering
+  - Marine Operations
+  - Instrumentation
 description: Supported Alvin launch and recovery operations, camera-system maintenance, and time-sensitive troubleshooting during a six-week research cruise.
 skills: 
   - Marine operations

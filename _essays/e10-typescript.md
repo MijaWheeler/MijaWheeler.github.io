@@ -1,0 +1,1 @@
+https://courses.ics.hawaii.edu/ics314f26/morea/typescript-1/experience-typescript-1-technical-essay.html

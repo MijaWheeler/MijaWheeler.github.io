@@ -1,6 +1,12 @@
 ---
 layout: post
 title: "Kalani Robotics: Building Robots and a Team"
+date_written: 2026-12-12
+project_date: 2021-06-01
+tags:
+  - Robotics
+  - Leadership
+  - Software Engineering
 description: Led programming and electrical work for a 40-member FIRST Robotics team, building Java robot controls and growing a student training program.
 skills: 
   - Java

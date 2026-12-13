@@ -6,10 +6,93 @@ title: Essays
 
 <section class="essay-list">
     <h1>Essays</h1>
+    <div class="essay-controls" aria-label="Essay search and filters">
+        <label>
+            <span>Search</span>
+            <input id="essay-search" type="search" placeholder="Search essays" autocomplete="off">
+        </label>
+        <label>
+            <span>Tag</span>
+            <select id="essay-tag-filter">
+                <option value="">All tags</option>
+                {% assign all_tags = "" | split: "," %}
+                {% for essay in site.essays %}
+                    {% unless essay.hidden == true or essay.published == false %}
+                        {% for tag in essay.tags %}
+                            {% unless all_tags contains tag %}
+                                {% assign all_tags = all_tags | push: tag %}
+                            {% endunless %}
+                        {% endfor %}
+                    {% endunless %}
+                {% endfor %}
+                {% assign all_tags = all_tags | sort %}
+                {% for tag in all_tags %}
+                <option value="{{ tag }}">{{ tag }}</option>
+                {% endfor %}
+            </select>
+        </label>
+        <label>
+            <span>Date written</span>
+            <select id="essay-written-filter">
+                <option value="">All written dates</option>
+                {% assign written_dates = "" | split: "," %}
+                {% for essay in site.essays %}
+                    {% unless essay.hidden == true or essay.published == false %}
+                        {% if essay.date_written %}
+                            {% assign written_date = essay.date_written | date: "%Y-%m-%d" %}
+                            {% unless written_dates contains written_date %}
+                                {% assign written_dates = written_dates | push: written_date %}
+                            {% endunless %}
+                        {% endif %}
+                    {% endunless %}
+                {% endfor %}
+                {% assign written_dates = written_dates | sort | reverse %}
+                {% for written_date in written_dates %}
+                <option value="{{ written_date }}">{{ written_date | date: "%B %-d, %Y" }}</option>
+                {% endfor %}
+            </select>
+        </label>
+        <label>
+            <span>Project date</span>
+            <select id="essay-project-filter">
+                <option value="">All project dates</option>
+                {% assign project_dates = "" | split: "," %}
+                {% for essay in site.essays %}
+                    {% unless essay.hidden == true or essay.published == false %}
+                        {% if essay.project_date %}
+                            {% assign project_date = essay.project_date | date: "%Y-%m-%d" %}
+                            {% unless project_dates contains project_date %}
+                                {% assign project_dates = project_dates | push: project_date %}
+                            {% endunless %}
+                        {% endif %}
+                    {% endunless %}
+                {% endfor %}
+                {% assign project_dates = project_dates | sort | reverse %}
+                {% for project_date in project_dates %}
+                <option value="{{ project_date }}">{{ project_date | date: "%B %Y" }}</option>
+                {% endfor %}
+            </select>
+        </label>
+    </div>
+    <p id="essay-result-count" class="essay-result-count" aria-live="polite"></p>
     {% for essay in site.essays %}
     {% unless essay.hidden == true or essay.published == false %}
-        <article>
+        {% assign written_date = essay.date_written | date: "%Y-%m-%d" %}
+        {% assign project_date = essay.project_date | date: "%Y-%m-%d" %}
+        {% assign essay_tags = essay.tags | join: "|" %}
+        <article class="essay-card"
+                 data-title="{{ essay.title | downcase | escape }}"
+                 data-excerpt="{{ essay.excerpt | strip_html | downcase | escape }}"
+                 data-tags="{{ essay_tags | downcase | escape }}"
+                 data-written="{{ written_date }}"
+                 data-project="{{ project_date }}">
             <h2><a href="{{ essay.url }}">{{ essay.title }}</a></h2>
+            {% if essay.date_written or essay.project_date %}
+            <p class="essay-card-meta">
+                {% if essay.date_written %}<span>Written {{ essay.date_written | date: "%B %-d, %Y" }}</span>{% endif %}
+                {% if essay.project_date %}<span>Project {{ essay.project_date | date: "%B %Y" }}</span>{% endif %}
+            </p>
+            {% endif %}
             <p>{{ essay.excerpt | strip_html | truncate: 240 }}</p>
             <a href="{{ essay.url }}">Read essay</a>
         </article>

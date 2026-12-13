@@ -1,0 +1,1 @@
+https://courses.ics.hawaii.edu/ics314f26/morea/coding-standards/experience-coding-standards-technical-essay.html

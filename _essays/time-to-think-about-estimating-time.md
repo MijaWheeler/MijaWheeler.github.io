@@ -1,7 +1,15 @@
 ---
 layout: essay
 title: It's Time to Think About Estimating Time
+date_written: 2026-12-12
+project_date: 2026-12-12
+tags:
+  - Professional Development
+  - Software Engineering
+  - Time Estimation
+hidden: false
 ---
+Date: Dec 12, 2026
 
 &nbsp;&nbsp;&nbsp;&nbsp;For [ICS 314](https://courses.ics.hawaii.edu/ics314f26/), I kept an estimation log for the homework assignments and quizzes completed during the semester. The goal was not simply to predict a completion time. It was to make my effort visible and then compare that prediction with the time the work actually required.
 

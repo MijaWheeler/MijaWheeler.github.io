@@ -709,6 +709,90 @@ footer p {
     font-size: calc(10px + 0.5vw); /* Matches p size */
 }
 
+.essay-view {
+    max-width: 900px;
+    margin: 25px auto;
+}
+
+.essay-view header {
+    margin-bottom: 20px;
+}
+
+.essay-meta,
+.project-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    margin-top: 12px;
+    color: var(--text-color);
+    font-size: 0.95em;
+}
+
+.essay-tags {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+}
+
+.essay-tag {
+    background-color: var(--light-background-color);
+    color: var(--link-color);
+    border-radius: 12px;
+    padding: 4px 9px;
+}
+
+.essay-controls {
+    display: grid;
+    grid-template-columns: minmax(200px, 2fr) repeat(3, minmax(150px, 1fr));
+    gap: 12px;
+    margin: 20px 0 10px;
+}
+
+.essay-controls label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-weight: 600;
+}
+
+.essay-controls input,
+.essay-controls select {
+    min-height: 42px;
+    padding: 8px 10px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    background: var(--background-color);
+    color: var(--text-color);
+    font: inherit;
+}
+
+.essay-result-count {
+    min-height: 1.5em;
+    margin: 8px 0 16px;
+    color: var(--text-color);
+}
+
+.essay-card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+@media (max-width: 800px) {
+    .essay-controls {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .essay-controls {
+        grid-template-columns: 1fr;
+    }
+}
+
 .youtube-container {
     width: 100%;
     max-width: var(--max-width);

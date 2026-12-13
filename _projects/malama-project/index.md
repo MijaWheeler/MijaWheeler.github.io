@@ -1,6 +1,12 @@
 ---
 layout: post
 title: Mālama Maunalua Low-Cost Habitat Cameras
+date_written: 2026-12-12
+project_date: 2022-01-01
+tags:
+  - Field Engineering
+  - Marine Technology
+  - Technical Documentation
 
 description: Built and deployed a fleet of ten low-cost ESP32-CAM systems for marine habitat monitoring, designed a near-shore deployment module, and wrote a plain-language user manual.
 

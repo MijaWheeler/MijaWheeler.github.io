@@ -259,6 +259,8 @@ include:
   - _projects
   - _essays
 
+exclude:
+  - _templates
 
 # Exclude from processing.
 # The following items will not be processed, by default.
