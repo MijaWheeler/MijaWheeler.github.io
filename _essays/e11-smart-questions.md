@@ -8,7 +8,7 @@ tags:
   - Open Source Software
   - Technical Communication
   - Software Engineering
-hidden: true
+hidden: false
 ---
 
 <!-- Prompt: https://courses.ics.hawaii.edu/ics314f26/morea/open-source-software/experience-smart-questions.html -->

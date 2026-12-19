@@ -8,7 +8,7 @@ tags:
   - Software Engineering
   - Athletic Software Engineering
   - Professional Development
-hidden: true
+hidden: false
 ---
 
 <!-- Prompt: https://courses.ics.hawaii.edu/ics314f26/morea/typescript-1/experience-typescript-1-technical-essay.html -->

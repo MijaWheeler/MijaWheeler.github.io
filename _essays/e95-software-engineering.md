@@ -8,9 +8,9 @@ tags:
   - Configuration Management
   - Coding Standards
   - Design Patterns
-hidden: true
+hidden: false
 ---
-
+<!-- e95 software eng>
 <!-- Prompt: https://courses.ics.hawaii.edu/ics314f26/morea/final-project/experience-software-engineering-technical-essay.html -->
 
 ICS 314 is built around web application development, but its most useful lessons are not limited to web applications. The course introduced software engineering concepts that apply to any project where several people, files, tools, or system components must work together. Three ideas stand out: configuration management, coding standards, and design patterns.

@@ -8,7 +8,7 @@ tags:
   - Software Engineering
   - Final Project
   - Programming
-hidden: true
+hidden: false
 ---
 
 <!-- Prompt: https://courses.ics.hawaii.edu/ics314f26/morea/design-patterns/experience-design-patterns-technical-essay.html -->

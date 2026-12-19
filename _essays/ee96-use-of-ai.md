@@ -8,7 +8,7 @@ tags:
   - Software Engineering
   - Professional Development
   - Final Project
-hidden: true
+hidden: false
 ---
 
 <!-- Prompt: https://courses.ics.hawaii.edu/ics314f26/morea/final-project/experience-my-use-of-ai-technical-essay.html -->
