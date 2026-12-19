@@ -33,3 +33,5 @@ Troubleshooting guidance also has to be written from the user's perspective. The
 Working with marine biologists taught me to adapt how I explained technical decisions. The goal was not to remove technical detail; it was to make the information useful to the people who needed it. A clear manual helps a team share knowledge, reduces dependence on one person, and makes it easier to maintain equipment after the original builder has moved on.
 
 The experience helped me see why I enjoy working between software, electrical engineering, and environmental conservation. The design matters, but so do the people who use it and the environment where it has to work. A field instrument is only complete when its hardware, software, deployment, and instructions work together.
+
+I did not use AI to complete the field work or to write this essay. The conclusions came from the deployment experience, conversations with users, and the documentation process itself.
